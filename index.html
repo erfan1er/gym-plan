@@ -84,7 +84,7 @@
     border:1px solid var(--line);padding:8px 8px;border-radius:10px;text-align:center;
     position:relative;overflow:hidden;
   }
-  .chip .k{display:block;font-size:10px;color:var(--faint);font-weight:600}
+  .chip .k{display:block;font-size:10px;color:var(--muted);font-weight:600}
   .chip b{color:var(--text);font-weight:800;font-family:var(--mono);font-size:13.5px;display:block;margin-top:1px}
   .chip .tag{font-size:9px;color:var(--volt);font-weight:700}
   .chip.warn .tag{color:var(--gold)}
@@ -106,7 +106,7 @@
     color:var(--muted);padding:8px 14px;min-height:48px;font-size:13px;font-weight:800;cursor:pointer;
     white-space:nowrap;text-align:center;position:relative;transition:all .18s ease;
   }
-  .tab .d{display:block;font-size:9.5px;color:var(--faint);font-weight:500;margin-top:-1px}
+  .tab .d{display:block;font-size:10px;color:var(--muted);font-weight:500;margin-top:-1px}
   .tab.on{
     background:var(--volt);border-color:var(--volt);color:#081000;
     box-shadow:0 4px 18px rgba(212,255,51,.22);transform:translateY(-1px);
@@ -151,6 +151,18 @@
   .segs{display:flex;gap:3px;margin-top:12px}
   .seg{flex:1;height:6px;border-radius:3px;background:var(--raise);border:1px solid var(--line);transition:.25s}
   .seg.on{background:var(--volt);border-color:var(--volt);box-shadow:0 0 8px rgba(212,255,51,.35)}
+  .wed-options{margin-top:14px;display:grid;gap:8px}
+  .wed-row{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .wed-row button{
+    background:var(--surf);color:var(--muted);border:1px solid var(--line2);
+    border-radius:10px;padding:7px 4px;min-height:44px;font-size:12.5px;font-weight:750;
+    cursor:pointer;line-height:1.6
+  }
+  .wed-row small{display:block;font-size:11px;font-weight:500}
+  .wed-row button[aria-pressed="true"]{color:var(--volt);background:var(--volt-glow);border-color:rgba(212,255,51,.5)}
+  .wed-row.length button[aria-pressed="true"]{color:var(--ice);background:rgba(56,232,255,.07);border-color:rgba(56,232,255,.45)}
+  .wed-hint,.warm-tip{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
+  .warm-tip{margin:0 0 10px}
 
   /* ── Interactive Mobility Box ── */
   .mob-box{
@@ -159,7 +171,7 @@
   }
   .mob-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
   .mob-title{font-size:12.5px;font-weight:800;color:var(--gold);display:flex;align-items:center;gap:6px}
-  .mob-sub{font-size:10.5px;color:var(--faint)}
+  .mob-sub{font-size:10.5px;color:var(--muted)}
   .mob-list{display:flex;flex-direction:column;gap:8px}
   .mob-card{
     background:var(--raise);border:1px solid var(--line);border-radius:10px;overflow:hidden;
@@ -250,7 +262,7 @@
     background:var(--raise);border:1px solid var(--line);border-radius:9px;
     padding:6px 10px;min-height:46px;display:flex;flex-direction:column;justify-content:center;
   }
-  .st .l{font-size:9px;color:var(--faint);letter-spacing:.4px;line-height:1.2;font-weight:700}
+  .st .l{font-size:10px;color:var(--muted);line-height:1.3;font-weight:700}
   .st .v{font-family:var(--mono);font-size:14.5px;font-weight:800;color:var(--text);line-height:1.3;margin-top:2px}
   .st.tap{cursor:pointer}
   .st.tap:active{background:var(--line)}
@@ -514,22 +526,22 @@ button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{o
 <div class="wrap">
   <header>
     <div class="top-row">
-      <div class="kick">PRO VERSION 2.0</div>
-      <div class="phase-pill">هندستند · قدرت · کنترل حرکت</div>
+      <div class="kick">PRO VERSION 2.1</div>
+      <div class="phase-pill">هنداستند · قدرت · کنترل حرکت</div>
     </div>
-    <h1>هایپرتروفی، <b>هنداستند و تثبیت ماسل‌آپ</b></h1>
-    <div class="sub">برنامهٔ تمرین با آموزش مرحله‌به‌مرحله · ۵ روز وزنه + ۱ روز مهارت</div>
+    <h1>عضله‌سازی، <b>هنداستند و ماسل‌آپ</b></h1>
+    <div class="sub">۵ روز وزنه و ۱ روز مهارت · یکشنبه و چهارشنبه پا</div>
     <div class="meta">
       <div class="chip"><span class="k">قد</span><b>۱۷۹</b><span class="tag">سانتی‌متر</span></div>
-      <div class="chip warn"><span class="k">وزن فعلی</span><b>۸۲.۶</b><span class="tag">۲.۰+ کیلو</span></div>
-      <div class="chip"><span class="k">عضله (SMM)</span><b>۳۸.۲</b><span class="tag">۰.۲+ کیلو</span></div>
-      <div class="chip warn"><span class="k">درصد چربی</span><b>۱۷.۱٪</b><span class="tag">هدف: ۱۴٪</span></div>
+      <div class="chip"><span class="k">وزن فعلی</span><b>۸۰</b><span class="tag">کیلو · تقریبی</span></div>
+      <div class="chip warn"><span class="k">عضله (SMM)</span><b>۳۸٫۲</b><span class="tag">کیلو · تست قبل</span></div>
+      <div class="chip warn"><span class="k">درصد چربی</span><b>۱۷٫۱٪</b><span class="tag">تست قبلی</span></div>
     </div>
   </header>
 
   <nav class="strip"><div class="inner" id="tabs"></div></nav>
   <main id="view"></main>
-  <footer>با زدن هر ست، تایمر هوشمند فعال می‌شود · وزنه‌های اولیه از فایل ارسالی‌اند؛ آن‌ها را با فرم و توان امروزت تنظیم کن.</footer>
+  <footer>با ثبت ست، تایمر استراحت بین ست‌ها شروع می‌شود. وزنه‌های قبلی را با فرم و توان امروزت تنظیم کن.</footer>
 </div>
 
 <!-- Rest Timer -->
@@ -582,7 +594,7 @@ const store = {
 const V="tp_pro_v2:";
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
-/* ================= بانک کامل حرکات (نسخه 2.0) ================= */
+/* ================= بانک حرکات ================= */
 const EX = {
   "mufull": {
     "ن": "ماسل‌آپ کامل روی میله (Strict/Clean)",
@@ -753,6 +765,21 @@ const EX = {
     "target": "مرکز پشت (رومبوئید و ذوزنقه میانی)، لتیسیموس",
     "swap": "روئینگ سینه‌تکیه دستگاه"
   },
+  "dbrow": {
+    "ن": "زیربغل دمبل تک‌دست روی نیمکت",
+    "eq": "نیمکت صاف و دمبل",
+    "setup": "یک دست و زانوی همان سمت را روی نیمکت محکم بگذار. پای دیگر روی زمین باشد. با دست آزاد دمبل را بگیر و پشتت را صاف نگه دار.",
+    "steps": [
+      "از دست کشیده شروع کن. آرنج همان دست را به سمت لگن بالا بکش.",
+      "بدون چرخش تنه یک ثانیه مکث کن و دمبل را طی دو ثانیه پایین بیاور.",
+      "بعد از تکمیل تکرارها، جای دست و پا را عوض کن و سمت دیگر را تمرین بده."
+    ],
+    "cues": ["وزنه را برای همین حرکت انتخاب کن. اگر یک سمت زودتر خسته شد، تکرارهای هر دو دست را به همان تعداد محدود کن."],
+    "err": ["تاب دادن تنه، بالا کشیدن شانه به طرف گوش یا رها کردن دمبل در برگشت."],
+    "breath": "بازدم هنگام کشیدن دمبل، دم در برگشت.",
+    "target": "زیربغل، عضلات میانی پشت و پشت شانه",
+    "swap": "روئینگ دمبل با تکیهٔ سینه روی میز شیب‌دار"
+  },
   "chestrow": {
     "ن": "روئینگ سینه‌تکیه دمبل (میز شیب‌دار)",
     "eq": "دمبل + میز شیب‌دار",
@@ -898,7 +925,7 @@ const EX = {
       "در ۲ ثانیه با کنترل کامل تا کشش همسترینگ باز کن."
     ],
     "cues": [
-      "ترتیب شروع چهارشنبه را حفظ کن، ولی پیش از پرس پا ست‌های گرم‌کردنی سبک همان حرکت را هم انجام بده؛ پشت ران، تضمین‌کنندهٔ بی‌درد شدن پرس پا نیست."
+      "پشت و لگن روی تکیه‌گاه ثابت بمانند. مکث کوتاه پایین را با وزنه‌ای انجام بده که در برگشت هم کنترلش کنی."
     ],
     "err": [
       "تکان دادن تنه و بلند کردن باسن از صندلی."
@@ -1133,9 +1160,9 @@ const EX = {
     "swap": "هک اسکوات دستگاه"
   },
   "gobletsquat": {
-    "ن": "هک اسکوات دستگاه / گابلت اسکوات با مکث پایین",
-    "eq": "دستگاه هک یا دمبل",
-    "setup": "هک اسکوات یا گابلت را بر اساس دسترسی و اجرای راحت انتخاب کن؛ هیچ‌کدام جایگزین خودکار حرکت دردناک نیست. ۲۲.۵ کیلو، بار مرجع گابلت است؛ وزنهٔ دستگاه هک را جداگانه تنظیم کن.",
+    "ن": "گابلت اسکوات با مکث پایین",
+    "eq": "یک دمبل",
+    "setup": "دمبل را با دو دست نزدیک سینه نگه دار. جای پا را طوری انتخاب کن که پاشنه‌ها روی زمین و تنه تحت کنترل بماند. اگر قبلاً اینجا وزنهٔ هک ثبت کرده‌ای، برای گابلت از آن عدد استفاده نکن.",
     "steps": [
       "در ۳ ثانیه، تا عمقی پایین برو که کف پا و کنترل تنه حفظ شود و درد نداشته باشی.",
       "۲ ثانیه در پایین مکث کن؛ تنش عضلانی را حفظ کن و روی مفصل ننشین.",
@@ -1149,7 +1176,36 @@ const EX = {
     ],
     "breath": "دم در پایین رفتن، بازدم در بالا آمدن.",
     "target": "چهارسر ران، سرین، ثبات زانو",
-    "swap": "اسکوات اسپلیت ثابت با مکث پایین"
+    "swap": "هک اسکوات دستگاه با بار جداگانه و فقط در دامنهٔ بدون درد"
+  },
+  "stepup": {
+    "ن": "استپ‌آپ روی سکوی کوتاه",
+    "eq": "استپ ثابت و بدون لغزش",
+    "setup": "روبه‌روی سکوی کوتاه بایست. تمام کف پای اول را روی سکو بگذار. برای حفظ تعادل می‌توانی کنار یک تکیه‌گاه ثابت بایستی.",
+    "steps": [
+      "با فشار پای روی سکو بالا برو. پای عقب را از زمین پرتاب نکن.",
+      "بالا یک لحظه تعادلت را حفظ کن و لگن را صاف نگه دار.",
+      "ظرف دو ثانیه پای عقب را آرام به زمین برگردان. تکرارهای یک طرف را تمام کن و بعد پا را عوض کن."
+    ],
+    "cues": ["ارتفاعی انتخاب کن که بتوانی پایین آمدن را هم کنترل کنی. زانو هم‌جهت پنجه حرکت کند."],
+    "err": ["هل دادن با پای عقب، افتادن از سکو یا ادامه دادن با درد زانو."],
+    "breath": "بالا رفتن با بازدم، پایین آمدن با دم.",
+    "target": "چهارسر، سرین و تعادل تک‌پا",
+    "swap": "در صورت نبود سکوی مطمئن، جلوپا دستگاه با بار سبک و دامنهٔ راحت"
+  },
+  "sideplank": {
+    "ن": "پلانک پهلو روی ساعد",
+    "eq": "زیرانداز",
+    "setup": "به پهلو دراز بکش. آرنج زیر شانه، ساعد روی زمین و یک پا کمی جلوتر از پای دیگر باشد.",
+    "steps": [
+      "با فشار ملایم ساعد به زمین، لگن را بلند کن تا سر، تنه و پاها در یک راستا باشند.",
+      "نفس را روان نگه دار. پیش از افت لگن یا چرخیدن تنه، آرام پایین بیا و سمت دیگر را اجرا کن."
+    ],
+    "cues": ["اگر اجرای کامل سخت است، زانوها را خم کن و روی ساعد و زانوی پایینی تکیه کن."],
+    "err": ["حبس نفس، افتادن روی شانه یا ادامه دادن با درد شانه."],
+    "breath": "طبیعی و پیوسته.",
+    "target": "عضلات مایل شکم و ثبات جانبی تنه",
+    "swap": "ددباگ روی زمین در صورت خستگی شانه"
   },
   "legext": {
     "ن": "جلوپا دستگاه (با مکث ۲ ثانیه‌ای بالا)",
@@ -1447,6 +1503,14 @@ const EX_LINKS = {
       "url": "https://www.strengthlog.com/cable-close-grip-seated-row/"
     }
   ],
+  "dbrow": [
+    {
+      "label": "روئینگ تک‌دست با تکیهٔ دست و زانو روی نیمکت",
+      "en": "One-Arm Dumbbell Row",
+      "src": "StrengthLog",
+      "url": "https://www.strengthlog.com/dumbbell-row/"
+    }
+  ],
   "chestrow": [
     {
       "label": "روئینگ دمبل با تکیهٔ سینه روی میز",
@@ -1718,6 +1782,23 @@ const EX_LINKS = {
       "src": "Lyfta",
       "url": "https://www.lyfta.app/exercise/dumbbell-goblet-squat-7ux",
       "note": "این لینک مربوط به گابلت است؛ برای نسخهٔ دستگاه هک، لینک جداگانهٔ همان دستگاه را ببین."
+    }
+  ],
+  "stepup": [
+    {
+      "label": "بالا رفتن از سکو با وزن بدن",
+      "en": "Step Up",
+      "src": "StrengthLog",
+      "url": "https://www.strengthlog.com/step-up/",
+      "note": "ابتدا مدل بدون وزنه را ببین. با سکوی کوتاه و ثابت شروع کن."
+    }
+  ],
+  "sideplank": [
+    {
+      "label": "پلانک پهلو روی ساعد",
+      "en": "Side Plank",
+      "src": "StrengthLog",
+      "url": "https://www.strengthlog.com/side-plank/"
     }
   ],
   "legext": [
@@ -2291,7 +2372,7 @@ const days = [
       ],
       [
         "cablerow",
-        4,
+        3,
         "۱۰–۱۲",
         90,
         "2-1-2-1",
@@ -2301,14 +2382,14 @@ const days = [
         false
       ],
       [
-        "chestrow",
-        3,
-        "۱۰–۱۲",
+        "dbrow",
+        2,
+        "۱۰–۱۲ هر دست",
         75,
-        "2-0-2-1",
-        "RIR 1",
-        "20",
-        "سینه چسبیده به میز — تمرکز روی تقارن",
+        "2-0-1-1",
+        "RIR 2",
+        "سبک",
+        "از سمت ضعیف‌تر شروع کن. بعد از هر دو سمت یک ست ثبت کن.",
         true
       ],
       [
@@ -2355,15 +2436,16 @@ const days = [
         "گودی کمر کاملاً چسبیده به زمین",
         false
       ]
-    ]
+    ],
+    "tab": "پشت و ماسل‌آپ"
   },
   {
     "key": "sun",
     "day": "یک‌شنبه",
     "wd": 0,
     "type": "train",
-    "title": "پا — زنجیرهٔ خلفی",
-    "focus": "همسترینگ · سرین · ساق · ثبات ضدچرخش",
+    "title": "پا و میان‌تنه",
+    "focus": "ددلیفت رومانیایی · بلغاری · پرس پا",
     "mob": [
       "موبیلیتی چرخش داخلی/خارجی هیپ نشسته (90/90 Hip Switches) — ۲×۸ هر طرف",
       "کشش پویا همسترینگ و هیپ (World's Greatest Stretch) — ۲×۶ هر طرف",
@@ -2384,13 +2466,13 @@ const days = [
       ],
       [
         "bulgarian",
-        4,
+        3,
         "۸–۱۰ هر پا",
         90,
         "2-1-1-0",
-        "RIR 1-2",
+        "RIR 2",
         "12.5",
-        "گام راحت، کف پای جلو روی زمین و زانو در امتداد پنجه؛ بدون اجبار به ساق عمود",
+        "زانو در امتداد پنجه و کف پای جلو روی زمین بماند. هر دو پا با هم یک ست‌اند.",
         false
       ],
       [
@@ -2405,30 +2487,19 @@ const days = [
         false
       ],
       [
-        "hipthrust",
+        "legpress",
         3,
         "۱۰–۱۲",
-        90,
-        "2-0-1-2",
-        "RIR 1-2",
-        "75",
-        "۲ ثانیه انقباض کامل سرین در بالا",
-        false
-      ],
-      [
-        "backext",
-        3,
-        "۱۲–۱۵",
-        60,
-        "2-1-2-1",
+        120,
+        "3-1-1-0",
         "RIR 2",
-        "وزن بدن",
-        "توقف در خط صاف بدن — بدون قوس کمر",
+        "90",
+        "بعد از پشت ران با بار سبک شروع کن. لگن روی پد بماند و دامنه را راحت نگه دار.",
         false
       ],
       [
         "calfstand",
-        4,
+        3,
         "۱۲–۱۵",
         60,
         "2-2-1-1",
@@ -2439,7 +2510,7 @@ const days = [
       ],
       [
         "pallof",
-        3,
+        2,
         "۱۲ هر طرف",
         45,
         "2-3-2-0",
@@ -2448,7 +2519,9 @@ const days = [
         "۳ ثانیه مکث در حالت دست صاف",
         false
       ]
-    ]
+    ],
+    "tab": "ددلیفت و پرس پا",
+    "tip": "اول ۵ دقیقه راه برو یا رکاب بزن. قبل از ددلیفت و پرس پا چند ست سبک از همان حرکت بزن. این ست‌ها را نشمار."
   },
   {
     "key": "mon",
@@ -2508,7 +2581,8 @@ const days = [
         "کیفیت قبل از خستگی؛ اگر شانه برای جلسهٔ سه‌شنبه ریکاور نشده، این بخش قدرتی را سبک‌تر یا حذف کن",
         false
       ]
-    ]
+    ],
+    "tab": "مهارت"
   },
   {
     "key": "tue",
@@ -2611,52 +2685,42 @@ const days = [
         "آرنج‌ها ثابت کنار پهلو",
         false
       ]
-    ]
+    ],
+    "tab": "سینه و شانه"
   },
   {
     "key": "wed",
     "day": "چهارشنبه",
     "wd": 3,
     "type": "train",
-    "title": "چهارسر و شانه",
-    "focus": "همسترینگ · چهارسر · عرض شانه",
+    "title": "پا و میان‌تنه",
+    "focus": "چهارسر · سرین · پشت ران",
     "mob": [
-      "موبیلیتی دورسی‌فلکشن مچ پا رو به دیوار (Knee-to-Wall) — ۲×۱۲ هر پا",
-      "کشش هیپ‌فلکسور نیم‌زانو (Half-Kneeling Hip Flexor Stretch) — ۲×۳۰ ثانیه هر سمت",
-      "وال‌سیت اختیاری، در زاویهٔ راحت — تا ۳×۳۰ ثانیه"
+      "مچ پا رو به دیوار (Knee-to-Wall) — ۱×۱۰ هر پا",
+      "کشش جلوی لگن در حالت نیم‌زانو — ۱×۲۰ ثانیه هر سمت",
+      "وال‌سیت اختیاری در زاویهٔ راحت — ۱×۲۰ ثانیه"
     ],
     "ex": [
       [
-        "legcurl",
+        "stepup",
         3,
-        "۱۰–۱۲",
-        75,
-        "2-1-2-1",
-        "RIR 1",
-        "45",
-        "ترتیب پیشنهادی؛ بعد از آن، گرم‌کردن اختصاصی سبک پرس پا را هم انجام بده",
-        false
-      ],
-      [
-        "legpress",
-        4,
-        "۱۰–۱۲",
-        120,
-        "3-1-1-0",
-        "RIR 1-2",
-        "90",
-        "جای پا و عمق راحت؛ لگن روی پد و مکث کنترل‌شده در پایین",
-        false
-      ],
-      [
-        "gobletsquat",
-        3,
-        "۸–۱۰",
-        120,
-        "3-2-1-0",
+        "۸–۱۰ هر پا",
+        90,
+        "2-0-1-1",
         "RIR 2",
-        "22.5",
-        "مکث در عمق قابل‌کنترل؛ بار ۲۲.۵ مربوط به گابلت است",
+        "وزن بدن",
+        "اول با وزن بدن و سکوی کوتاه شروع کن. بعد از هر دو پا یک ست ثبت کن.",
+        true
+      ],
+      [
+        "hipthrust",
+        3,
+        "۱۰–۱۲",
+        90,
+        "2-0-1-2",
+        "RIR 2",
+        "75",
+        "بدون قوس دادن کمر، بالای حرکت ۲ ثانیه مکث کن.",
         false
       ],
       [
@@ -2665,37 +2729,63 @@ const days = [
         "۱۲–۱۵",
         60,
         "2-0-1-2",
-        "RIR 1",
+        "RIR 1-2",
         "40",
         "بدون ضربه در شروع، ۲ ثانیه انقباض کامل در بالا",
         false
       ],
       [
-        "lateral",
-        4,
-        "۱۲–۱۵",
-        60,
-        "2-0-1-1",
-        "RIR 1",
-        "7.5",
-        "فرکانس دوم دلت میانی برای عرض شانه",
+        "legcurl",
+        3,
+        "۱۰–۱۲",
+        75,
+        "2-1-2-1",
+        "RIR 2",
+        "45",
+        "پشت و لگن ثابت، یک ثانیه مکث در پایین.",
         false
       ],
       [
         "calfseat",
         3,
-        "۱۵–۲۰",
+        "۱۲–۱۵",
         45,
         "2-2-1-2",
-        "RIR 1",
+        "RIR 1-2",
         "40",
-        "هدف‌گیری عضله نعلی ساق",
+        "۲ ثانیه مکث در پایین و ۲ ثانیه در بالا.",
         false
       ],
       [
+        "sideplank",
+        3,
+        "۲۰–۳۰ ثانیه هر طرف",
+        60,
+        "تنفس آرام",
+        "با حفظ فرم",
+        "۲۰ ثانیه",
+        "هر دو طرف یک ست است. قبل از افت لگن یا چرخش تنه تمام کن.",
+        false
+      ]
+    ],
+    "tab": "پا و شکم",
+    "tip": "۵ دقیقه راه برو یا رکاب بزن. پیش از حرکت اول و هیپ‌تراست چند ست سبک بزن و آن‌ها را نشمار. جلسهٔ اول هر ست را با ۲ تکرار ذخیره تمام کن.",
+    "alternates": {
+      "stepup": [
+        "gobletsquat",
+        3,
+        "۸–۱۰",
+        120,
+        "3-2-1-0",
+        "RIR 2",
+        "22.5",
+        "دمبل نزدیک سینه، ۲ ثانیه مکث در عمق راحت. وزنهٔ هک و گابلت متفاوت است.",
+        false
+      ],
+      "sideplank": [
         "kneeraise",
         3,
-        "۱۲–۱۵",
+        "۱۰–۱۲",
         60,
         "2-0-1-1",
         "RIR 1-2",
@@ -2703,7 +2793,7 @@ const days = [
         "چرخش لگن به بالا بدون تاب خوردن",
         false
       ]
-    ]
+    }
   },
   {
     "key": "thu",
@@ -2711,7 +2801,7 @@ const days = [
     "wd": 4,
     "type": "train",
     "title": "بالاتنهٔ کمکی، قامت، بازو و هنداستند",
-    "focus": "فرکانس سوم هنداستند · دلت خلفی · بازو",
+    "focus": "هنداستند · پشت و کنار شانه · بازو",
     "mob": [
       "موبیلیتی مچ دست + اکستنشن سینه‌ای روی فوم‌رولر — ۳ دقیقه",
       "حرکت Y-T-W روی میز شیب‌دار بدون وزنه (فعال‌سازی کتف) — ۲×۸",
@@ -2752,14 +2842,14 @@ const days = [
         false
       ],
       [
-        "bentlateral",
+        "lateral",
         3,
-        "۱۵",
+        "۱۲–۱۵",
         60,
         "2-0-1-1",
-        "RIR 1",
-        "6",
-        "سینه تکیه بر میز شیب‌دار",
+        "RIR 1-2",
+        "7.5",
+        "نوبت دوم نشر جانب این هفته. بدون تاب دادن تنه تا حدود ارتفاع شانه بالا بیاور.",
         false
       ],
       [
@@ -2806,7 +2896,8 @@ const days = [
         "",
         false
       ]
-    ]
+    ],
+    "tab": "شانه و بازو"
   },
   {
     "key": "fri",
@@ -2824,11 +2915,15 @@ const info = [
     "body": "\u003cp>\u003cstrong>جایگاه فعلی تو: فاز ۲ دیواری.\u003c/strong> طبق توضیحت تا حدود ۷۰ درجه نسبت به زمین و نزدیک حالت عمودی بالا رفته‌ای. نقطهٔ شروع این نسخه همین سطح قابل‌کنترل است؛ برگشت اجباری به فاز جعبه لازم نیست.\u003c/p>\u003cul>\u003cli>\u003cstrong>تثبیت:\u003c/strong> دوشنبه ۴ ست و سه‌شنبه در صورت آمادگی ۳ ستِ کوتاه، هرکدام تا ۱۵–۲۰ ثانیه؛ پاها روی دیوار، تنفس روان و خروج آرام. با افت فرم زودتر پایین بیا.\u003c/li>\u003cli>\u003cstrong>قدم بعد:\u003c/strong> پس از دو جلسهٔ باکیفیت، فقط اندکی به دیوار نزدیک‌تر شو. زاویه و زمان را هم‌زمان افزایش نده؛ ۹۰ درجه هدفی برای رسیدن اجباری در یک تاریخ معین نیست.\u003c/li>\u003cli>\u003cstrong>تمرین تعادل فعلی:\u003c/strong> شناخت فشار کف دست و انگشتان با پاهای متکی. Wall Float و جدا کردن پاها برای بعد از تسلط بر خط بدن نزدیک عمودی و یادگیری خروج چرخشی است.\u003c/li>\u003cli>\u003cstrong>آسان‌تر کردن:\u003c/strong> اگر امروز آمادگی کمتر است، زاویه را کم کن یا از جعبه کمک بگیر. با علائم غیرعادی سر، سرگیجه یا اختلال دید تمرین وارونه را قطع کن.\u003c/li>\u003c/ul>\u003cp>\u003ca href=\"https://www.calixpert.com/exercises/wall-walks\" target=\"_blank\" rel=\"noopener noreferrer\">ورود و برگشت از دیوار — Calixpert\u003c/a> · \u003ca href=\"https://gmb.io/handstand/\" target=\"_blank\" rel=\"noopener noreferrer\">خط بدن و مراحل تعادل — GMB\u003c/a>\u003c/p>"
   },
   {
-    "t": "تنظیم تمرین پا و واکنش به درد زانو",
-    "body": "\u003cul>\u003cli>چند دقیقه گرم‌کردن عمومی و ست‌های سبک همان حرکت را قبل از ست کاری انجام بده. شروع با پشت ران، تضمین‌کنندهٔ اجرای بی‌درد پرس پا نیست.\u003c/li>\u003cli>در بلغاری، گابلت و پرس پا، زانو هم‌جهت پنجه و کل کف پا متکی باشد. عمق، بار و جای پا را با کنترل و راحتی تنظیم کن؛ حرکت طبیعی زانو به جلو ممنوع نیست.\u003c/li>\u003cli>وال‌سیت یک تمرین ایزومتریک اختیاری است؛ زاویه و زمان باید راحت باشد. پاسخ درد بین افراد فرق می‌کند و نباید از کاهش موقت درد برای فشار آوردن بیشتر استفاده کرد.\u003c/li>\u003cli>با درد مفصل، بار یا دامنه را کم کن؛ اگر درد ادامه داشت، حرکت را متوقف کن. درد تکرارشونده، تورم یا اختلال عملکرد نیاز به بررسی دارد.\u003c/li>\u003c/ul>\u003cp>\u003ca href=\"https://www.orthoinfo.org/recovery/knee-conditioning-program/knee-pdf/\" target=\"_blank\" rel=\"noopener noreferrer\">راهنمای تمرین و توجه به درد زانو — AAOS\u003c/a> · \u003ca href=\"https://pubmed.ncbi.nlm.nih.gov/31735531/\" target=\"_blank\" rel=\"noopener noreferrer\">پژوهش دربارهٔ پاسخ متفاوت درد به تمرین ایزومتریک\u003c/a>\u003c/p>"
+    "t": "دو جلسهٔ پا در هفته",
+    "body": "\u003cp>یکشنبه و چهارشنبه هرکدام ۱۸ ست کاری دارند. جمعه همچنان روز استراحت است.\u003c/p>\u003cul>\u003cli>\u003cstrong>یکشنبه\u003c/strong> بعد از ددلیفت رومانیایی و بلغاری، پشت ران و پرس پا را بزن. ساق ایستاده و پالوف پرس پایان جلسه‌اند.\u003c/li>\u003cli>\u003cstrong>چهارشنبه\u003c/strong> این بار استپ‌آپ و پلانک پهلو را امتحان کن. جلسهٔ بعد با انتخاب گابلت، حرکت شکم هم به بالاآوردن زانو از بارفیکس تغییر می‌کند. در هر جلسه فقط یک مدل را انجام بده.\u003c/li>\u003cli>\u003cstrong>شروع دوباره\u003c/strong> برای چهارشنبهٔ اول وزنه‌ای انتخاب کن که آخر هر ست هنوز بتوانی دست‌کم دو تکرار تمیز دیگر بزنی. در نگه‌داشتن‌ها قبل از افت فرم تمام کن.\u003c/li>\u003cli>\u003cstrong>وقت کم\u003c/strong> حالت کوتاه فقط سه حرکت اول را نشان می‌دهد. اگر فرصت داشتی، به حالت کامل برگرد و از همان‌جا ادامه بده. تیک حرکات مشترک حفظ می‌شود.\u003c/li>\u003c/ul>\u003cp>برای شروع جلسهٔ بعد، تیک‌های قبلی را از پایین صفحه پاک کن. وزنه‌ها و تاریخچه می‌مانند. مدل چهارشنبه را خودت تغییر بده.\u003c/p>\u003cp>\u003ca href=\"https://acsm.org/resistance-training-guidelines-update-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">راهنمای تمرین مقاومتی کالج پزشکی ورزشی آمریکا\u003c/a>\u003c/p>"
   },
   {
-    "t": "کنترل دو سمت؛ فراتر از عدد بادی‌آنالیز",
+    "t": "تنظیم تمرین پا و واکنش به درد زانو",
+    "body": "\u003cul>\u003cli>چند دقیقه گرم‌کردن عمومی و ست‌های سبک همان حرکت را قبل از ست کاری انجام بده. شروع با پشت ران، تضمین‌کنندهٔ اجرای بی‌درد پرس پا نیست.\u003c/li>\u003cli>در بلغاری، استپ‌آپ، گابلت و پرس پا، زانو هم‌جهت پنجه و کل کف پا متکی باشد. عمق، بار و جای پا را با کنترل و راحتی تنظیم کن؛ حرکت طبیعی زانو به جلو ممنوع نیست.\u003c/li>\u003cli>وال‌سیت یک تمرین ایزومتریک اختیاری است؛ زاویه و زمان باید راحت باشد. پاسخ درد بین افراد فرق می‌کند و نباید از کاهش موقت درد برای فشار آوردن بیشتر استفاده کرد.\u003c/li>\u003cli>اگر حین حرکت درد مفصل داشتی، حرکت را متوقف کن و برای بررسی با پزشک یا فیزیوتراپیست مشورت کن.\u003c/li>\u003c/ul>\u003cp>\u003ca href=\"https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/\" target=\"_blank\" rel=\"noopener noreferrer\">راهنمای تمرین و توجه به درد زانو — AAOS\u003c/a> · \u003ca href=\"https://pubmed.ncbi.nlm.nih.gov/31735531/\" target=\"_blank\" rel=\"noopener noreferrer\">پژوهش دربارهٔ پاسخ متفاوت درد به تمرین ایزومتریک\u003c/a>\u003c/p>"
+  },
+  {
+    "t": "کنترل دو سمت بدن در تمرین",
     "body": "\u003cp>اعداد ۴.۰۶ و ۳.۹۳ کیلوگرمِ دو دست، برآورد بافت بدون چربی دستگاه‌اند؛ اختلاف ۱۳۰ گرم به‌تنهایی ضعف عملکردی یا نیاز به ست اضافه برای یک دست را ثابت نمی‌کند.\u003c/p>\u003cul>\u003cli>در حرکات تک‌دست، اگر یک سمت در دامنه و فرم یکسان زودتر خسته می‌شود، با همان سمت شروع کن و تعداد تکرار سمت دیگر را برابر نگه دار.\u003c/li>\u003cli>در پرس با دو دمبل، هر دو دست هم‌زمان و با کنترل حرکت کنند؛ با رسیدن یکی از دو سمت به RIR هدف، ست را تمام کن.\u003c/li>\u003cli>سمت چپ را صرفاً به دلیل عدد تست، مجبور به تکرار یا بار اضافه نکن. تفاوت پایدار قدرت یا کنترل را جداگانه بررسی کن.\u003c/li>\u003c/ul>"
   },
   {
@@ -2849,15 +2944,68 @@ let active = todayIdx >= 0 ? todayIdx : 0;
 const tabsEl = document.getElementById("tabs");
 const view   = document.getElementById("view");
 
-const getSets = (k,i) => parseInt(store.get(V+k+":"+i) || "0",10) || 0;
-const setSets = (k,i,n) => n>0 ? store.set(V+k+":"+i,String(n)) : store.del(V+k+":"+i);
+// Version 2 backups identify weights and checkmarks by the original array position.
+// Resolve that position by exercise, even after a reorder or a Wednesday switch.
+const slotsV2 = {
+  sat:["mufull","explosivepull","pulldown","cablerow","chestrow","pullover","facepull","inclinecurl","deadbug"],
+  sun:["rdl","bulgarian","legcurl","hipthrust","backext","calfstand","pallof"],
+  mon:["hs_hold","hs_balance","mu_combo","pikepushup"],
+  tue:["hs_hold","inclinedb","flatdb","ohpdb","lateral","lateralcable","cablefly","pushdown"],
+  wed:["legcurl","legpress","gobletsquat","legext","lateral","calfseat","kneeraise"],
+  thu:["hs_balance","pullup","revpecdeck","bentlateral","ezcurl","hammer","ohtricep","pallof"]
+};
+function slotFor(day,id){
+  const slot=slotsV2[day].indexOf(id);
+  return slot<0 ? id : slot;
+}
+// Carry weights and history across days, but never credit a set to another day.
+const movedFrom={"sun:legpress":"wed","wed:hipthrust":"sun","thu:lateral":"wed"};
+const weightDay=(day,id)=>movedFrom[day+":"+id] || day;
+function weightKey(day,id){
+  const origin=weightDay(day,id);
+  return V+"wt:"+origin+":"+slotFor(origin,id);
+}
+const setsKey=(day,id)=>V+day+":"+slotFor(day,id);
+const getSets=(day,id)=>Math.max(0,parseInt(store.get(setsKey(day,id)),10)||0);
+const setSets=(day,id,n)=>n>0 ? store.set(setsKey(day,id),String(n)) : store.del(setsKey(day,id));
 const getMob  = (k,m) => store.get(V+"mob:"+k+":"+m) === "1";
 const setMob  = (k,m,v) => v ? store.set(V+"mob:"+k+":"+m,"1") : store.del(V+"mob:"+k+":"+m);
+
+const wednesday=days.find(d=>d.key==="wed");
+const wedFull=wednesday.ex;
+function applyWednesday(){
+  const alt=store.get(V+"wedGoblet")==="1";
+  const short=store.get(V+"wedShort")==="1";
+  const exercises=alt ? wedFull.map(e=>wednesday.alternates[e[0]] || e) : wedFull;
+  wednesday.ex=short ? exercises.slice(0,3) : exercises;
+  wednesday.title=short ? "جلسهٔ کوتاه پا" : "پا و میان‌تنه";
+  wednesday.focus=short ? "۳ حرکت · حدود ۲۵ تا ۳۵ دقیقه" : "۶ حرکت · حدود ۴۰ تا ۵۵ دقیقه";
+}
+function chooseWednesday(key,value){
+  if((store.get(V+key)||"0")===value)return;
+  store.set(V+key,value);
+  applyWednesday();
+  syncTabs();
+  renderView();
+  document.querySelector('.wed-row [data-choice="'+key+'"][aria-pressed="true"]')?.focus({preventScroll:true});
+}
+function wedOptions(){
+  const short=wednesday.ex.length<wedFull.length;
+  const row=(key,label,options)=>`<div class="wed-row ${key==="wedShort"?"length":""}" role="group" aria-label="${label}">
+    ${options.map(([name,note],i)=>`<button type="button" data-choice="${key}" aria-pressed="${(store.get(V+key)==="1")===Boolean(i)}"
+      onclick="chooseWednesday('${key}','${i}')">${name}${note?`<small>${note}</small>`:""}</button>`).join("")}
+  </div>`;
+  return `<div class="wed-options">
+    ${row("wedShort","حجم تمرین",[["کامل · ۱۸ ست"],["کوتاه · ۹ ست"]])}
+    ${row("wedGoblet","تمرین امروز",[["استپ‌آپ",short?"":"پلانک پهلو"],["گابلت اسکوات",short?"":"بالا آوردن زانو"]])}
+    <p class="wed-hint">${short?"سه حرکت اول را بزن. اگر وقت داشتی با انتخاب «کامل» ادامه بده.":"این هفته یک مدل را بزن و چهارشنبهٔ بعد مدل دیگر را انتخاب کن."}</p>
+  </div>`;
+}
 
 function dayProgress(d){
   if(d.type!=="train") return [0,0];
   let done=0,total=0;
-  d.ex.forEach((e,i)=>{ total+=e[1]; done+=Math.min(getSets(d.key,i),e[1]); });
+  d.ex.forEach(([id,sets])=>{ total+=sets; done+=Math.min(getSets(d.key,id),sets); });
   return [done,total];
 }
 
@@ -2873,13 +3021,13 @@ function buildTabs(){
     tabsEl.appendChild(b); TABS.push({key,el:b}); return b;
   };
   days.forEach((d,i)=>{
-    const b=add(i,d.day,d.type==="rest"?"استراحت":d.title.split(" ")[0]+"...",false);
+    const b=add(i,d.day,d.type==="rest"?"استراحت":d.tab,false);
     if(d.type==="rest") b.classList.add("rest");
     if(d.wd===todayWd) b.classList.add("today");
   });
-  add("inb","آنالیز بدن","مقایسه دو تست",true);
+  add("inb","آنالیز بدن","وزن و تست‌ها",true);
   add("nut","تغذیه","ریکمپ · کالری",true);
-  add("info","راهنما","هنداستند · زانو",true);
+  add("info","راهنما","مهارت · پا",true);
   syncTabs();
 }
 function syncTabs(){
@@ -2901,36 +3049,37 @@ function selectTab(key,el){
 function renderInBody(){
   view.innerHTML=`<div class="nut">
     <div class="dhead">
-      <h2>کارنامهٔ ترکیب بدنی (Accuniq BC300)</h2>
-      <div class="focus">مقایسه تست اول (۸۰.۶kg) تا تست فعلی (۸۲.۶kg) · امتیاز کل: ۸۹ از ۱۰۰</div>
+      <h2>وزن فعلی حدود ۸۰ کیلوگرم</h2>
+      <div class="focus">هنوز تست ترکیب بدنی جدید ندادی. تغییر عضله و چربی از روی وزن به‌تنهایی مشخص نمی‌شود.</div>
     </div>
     <div class="ncard">
-      <div class="ntitle">روند تغییرات کلیدی بدن شما</div>
+      <div class="ntitle">دو تست قبلی با دستگاه Accuniq BC300</div>
+      <p>وزن در تست اول ۸۰٫۶ و در تست دوم ۸۲٫۶ کیلوگرم بود. امتیاز تست دوم ۸۹ از ۱۰۰ بود. اعداد زیر مربوط به تست دوم‌اند و تغییرشان با تست اول مقایسه شده است.</p>
       <div class="inb-grid">
         <div class="inb-box">
           <div class="lbl">توده عضلانی اسکلتی (SMM)</div>
-          <div class="val">۳۸.۲ kg</div>
-          <div class="diff up-good">▲ ۰.۲+ کیلوگرم (از ۳۸.۰)</div>
+          <div class="val">۳۸٫۲ kg</div>
+          <div class="diff up-good">افزایش از ۳۸ به ۳۸٫۲ کیلو</div>
         </div>
         <div class="inb-box">
           <div class="lbl">توده بدون چربی نرم (SLM)</div>
-          <div class="val">۶۳.۷ kg</div>
-          <div class="diff up-good">▲ ۰.۳+ کیلوگرم (از ۶۳.۴)</div>
+          <div class="val">۶۳٫۷ kg</div>
+          <div class="diff up-good">افزایش از ۶۳٫۴ به ۶۳٫۷ کیلو</div>
         </div>
         <div class="inb-box">
           <div class="lbl">درصد چربی بدن (PBF)</div>
-          <div class="val">۱۷.۱٪</div>
-          <div class="diff up-warn">▲ ۱.۷+ درصد (از ۱۵.۴٪)</div>
+          <div class="val">۱۷٫۱٪</div>
+          <div class="diff up-warn">افزایش از ۱۵٫۴٪ به ۱۷٫۱٪</div>
         </div>
         <div class="inb-box">
           <div class="lbl">توده چربی کل (Fat Mass)</div>
-          <div class="val">۱۴.۱ kg</div>
-          <div class="diff up-warn">▲ ۱.۷+ کیلوگرم (از ۱۲.۴)</div>
+          <div class="val">۱۴٫۱ kg</div>
+          <div class="diff up-warn">افزایش از ۱۲٫۴ به ۱۴٫۱ کیلو</div>
         </div>
       </div>
     </div>
     <div class="ncard">
-      <div class="ntitle">برآورد بافت بدون چربی اندام‌ها</div><p>اعداد بادی‌آنالیز برآوردند و با آب بدن، غذا و شرایط اندازه‌گیری تغییر می‌کنند. برای مقایسه، تست‌ها را در شرایط مشابه انجام بده؛ اختلاف کوچک یک تست به‌تنهایی تشخیص ضعف یا عدم تقارن نیست.</p>
+      <div class="ntitle">برآوردهای تست دوم</div><p>برای مقایسهٔ بهتر، تست بعدی را در شرایط مشابه انجام بده. اختلاف کوچک دو سمت در یک تست، به‌تنهایی نشانهٔ ضعف نیست.</p>
       <ul class="nlist">
         <li><b>دست راست:</b> <span class="hi">۴.۰۶ کیلوگرم</span> در برابر <b>دست چپ: ۳.۹۳ کیلوگرم</b> (اختلاف برآوردشده: ۱۳۰ گرم؛ کنترل دو سمت را بر اساس کیفیت و توان واقعی اجرا انجام بده).</li>
         <li><b>پای راست:</b> ۱۰.۷۰ کیلوگرم در برابر <b>پای چپ: ۱۰.۶۷ کیلوگرم</b> (اعداد نزدیک‌اند؛ ارزیابی قدرت، کنترل و علائم زانو جدا از این تست است).</li>
@@ -2944,23 +3093,23 @@ function renderNut(){
   view.innerHTML=`<div class="nut">
     <div class="ncard ncal">
       <div class="big">۲۳۵۰</div>
-      <div class="u">هدف اولیهٔ روزانهٔ برنامه؛ قابل بازبینی</div>
-      <div class="rg">برآورد TDEE: ۲۸۴۷ کالری · کسری اولیهٔ پیشنهادی: حدود ۵۰۰ کالری</div>
+      <div class="u">کالری روزانه در برنامهٔ قبلی</div>
+      <div class="rg">مصرف روزانهٔ ۲۸۴۷ کالری برآورد تست دوم بود. با وزن فعلی حدود ۸۰ کیلو، کسری واقعی روزانه مشخص نیست.</div>
     </div>
     <div class="ncard">
-      <div class="ntitle">تقسیم پیشنهادی درشت‌مغذی‌ها (وزن مرجع ۸۲.۶ کیلوگرم)</div>
+      <div class="ntitle">درشت‌مغذی‌های همان برنامه</div>
       <div class="macros">
-        <div class="macro m-pro"><div class="g">۱۷۰</div><div class="n">پروتئین (g)</div><div class="p">~۲.۰۵g/kg</div></div>
+        <div class="macro m-pro"><div class="g">۱۷۰</div><div class="n">پروتئین (g)</div><div class="p">حدود ۲٫۱ گرم به ازای هر کیلو</div></div>
         <div class="macro m-fat"><div class="g">۶۲</div><div class="n">چربی (g)</div><div class="p">بخشی از انرژی روزانه</div></div>
         <div class="macro m-carb"><div class="g">۲۷۸</div><div class="n">کربوهیدرات (g)</div><div class="p">سوخت تمرین و مهارت</div></div>
       </div>
     </div>
     <div class="ncard">
-      <div class="ntitle">استراتژی تغذیه برای کاهش چربی از ۱۷.۱٪ به ۱۴٪</div>
+      <div class="ntitle">پیگیری وزن و کیفیت تمرین</div>
       <ul class="nlist">
-        <li><span class="hi">هدف دوره:</span> کاهش تدریجی چربی با تلاش برای حفظ قدرت و عضله. اعداد ترکیب بدنی تخمینی‌اند؛ دور کمر، روند وزن و کیفیت تمرین را هم دنبال کن.</li>
+        <li>۱۴٪ هدف قبلی چربی بدن بود. آخرین تست ۱۷٫۱٪ را نشان می‌داد و درصد فعلی مشخص نیست.</li>
         <li><b>تغذیهٔ اطراف تمرین:</b> بخشی از کربوهیدرات و پروتئین روزانه را در وعده‌های نزدیک تمرین قرار بده؛ مقدار و فاصلهٔ وعده را با گوارش و انرژی خودت تنظیم کن. درصد ثابت ۴۰٪ لازم نیست.</li>
-        <li><b>بازبینی روند:</b> هدف اولیهٔ برنامه حدود <b>۰.۴ تا ۰.۵ کیلوگرم کاهش در هفته</b> است. میانگین وزن چند صبح را مقایسه کن؛ پس از دو تا سه هفته، انرژی دریافتی را با روند واقعی، گرسنگی، ریکاوری و عملکرد تمرین تنظیم کن.</li>
+        <li>برای دو تا سه هفته میانگین وزن صبحگاهی، دور کمر، انرژی در تمرین و روند وزنه‌ها را کنار هم ببین. از روی یک عدد ترازو کالری را کمتر نکن.</li>
         <li><b>مایعات:</b> در طول روز و تمرین منظم بنوش؛ نیاز با گرما، تعریق و طول تمرین فرق می‌کند. نوشیدن مقدار ثابت آب، درمان یا تضمین سلامت تاندون نیست.</li>
       </ul>
     </div>
@@ -3029,13 +3178,15 @@ function renderView(){
         </div>
       </div>
       <div class="segs">${segs}</div>
+      ${d===wednesday ? wedOptions() : ""}
     </div>
 
     <div class="mob-box">
       <div class="mob-head">
-        <span class="mob-title">🔥 پروتکل موبیلیتی و آماده‌سازی مفصل</span>
-        <span class="mob-sub">سبک و کنترل‌شده · بعد از اجرا تیک بزن</span>
+        <span class="mob-title">🔥 گرم‌کردن و موبیلیتی</span>
+        <span class="mob-sub">بعد از اجرا تیک بزن</span>
       </div>
+      ${d.tip?`<p class="warm-tip">${d.tip}</p>`:""}
       <div class="mob-list">${mobHtml}</div>
     </div>
 
@@ -3044,8 +3195,8 @@ function renderView(){
   d.ex.forEach((e,i)=>{
     const [id,sets,reps,rest,tempo,rir,defWt,note,isAsym]=e;
     const X=EX[id]||{}, name=X["ن"]||id;
-    const cs=Math.min(getSets(d.key,i),sets);
-    const savedWt=store.get(V+"wt:"+d.key+":"+i);
+    const cs=Math.min(getSets(d.key,id),sets);
+    const savedWt=store.get(weightKey(d.key,id));
     const wt = savedWt !== null ? savedWt : (defWt || "");
     const li=(a,c="")=>(a||[]).map(t=>`<li class="${c}">${t}</li>`).join("");
     let dots="";
@@ -3065,11 +3216,11 @@ function renderView(){
         </div>
       </div>
       <div class="stats">
-        <span class="st"><span class="l">ست × تکرار</span><span class="v">${faD(sets)} × ${reps}</span></span>
-        <span class="st tap rir" onclick="openTempo('${tempo}')"><span class="l">شدت (RIR)</span><span class="v">${rir}</span></span>
+        <span class="st"><span class="l">${id==="sideplank"?"ست × زمان":"ست × تکرار"}</span><span class="v">${faD(sets)} × ${reps}</span></span>
+        <span class="st tap rir" onclick="openTempo('${tempo}')"><span class="l">${id==="sideplank"?"شدت":"شدت (RIR)"}</span><span class="v">${rir}</span></span>
         <span class="st tap tempo" onclick="openTempo('${tempo}')"><span class="l">تمپو ؟</span><span class="v">${tempo}</span></span>
         <span class="st tap rest" onclick="restFor('${d.key}',${i})"><span class="l">استراحت</span><span class="v">${faD(rest)}ث</span></span>
-        <span class="st wt"><span class="l">${id.startsWith("hs_")?"سطح تمرین":"وزنه (kg)"}</span>
+        <span class="st wt"><span class="l">${id.startsWith("hs_")?"سطح تمرین":id==="sideplank"?"زمان هر سمت":"وزنه (kg)"}</span>
           <input type="text" value="${esc(wt)}" placeholder="—" onchange="logWt('${d.key}',${i},this)">
         </span>
       </div>
@@ -3104,7 +3255,7 @@ function renderView(){
     </div>`;
   });
 
-  html+=`</div><div class="dfoot"><button class="reset" onclick="resetDay('${d.key}')">ریست کردن تیک‌های امروز</button></div>`;
+  html+=`</div><div class="dfoot"><button class="reset" onclick="resetDay('${d.key}')">${d===wednesday?"پاک کردن تیک‌های هر دو مدل چهارشنبه":"پاک کردن تیک‌های این روز"}</button></div>`;
   view.innerHTML=html;
 }
 
@@ -3128,9 +3279,10 @@ function toggleMobLearn(k,idx){
 
 function tapSet(k,i,s){
   const d=days[active], sets=d.ex[i][1], rest=d.ex[i][3];
-  const cur=Math.min(getSets(k,i),sets);
+  const id=d.ex[i][0];
+  const cur=Math.min(getSets(k,id),sets);
   const next=(s===cur)?s-1:s;
-  setSets(k,i,next);
+  setSets(k,id,next);
   const card=document.getElementById("c-"+k+"-"+i);
   if(card){
     card.querySelectorAll(".dot").forEach((el,idx)=>el.classList.toggle("on",idx<next));
@@ -3153,15 +3305,16 @@ function restFor(k,i){
   startTimer(e[3],(EX[e[0]]||{})["ن"]||"");
 }
 
-function logWt(k,i,el){
-  const v=el.value.trim();
-  if(v) store.set(V+"wt:"+k+":"+i,v); else store.del(V+"wt:"+k+":"+i);
-  el.blur();
-}
+let logWt;
 
 function resetDay(k){
   const d=days.find(x=>x.key===k);
-  d.ex.forEach((_,i)=>store.del(V+k+":"+i));
+  const exercises=d===wednesday ? [...wedFull,...Object.values(d.alternates)] : d.ex;
+  exercises.forEach(([id])=>setSets(k,id,0));
+  if(d===wednesday){
+    store.del(V+"wedShort");
+    applyWednesday();
+  }
   (d.mob||[]).forEach((_,m)=>store.del(V+"mob:"+k+":"+m));
   renderView(); syncTabs();
 }
@@ -3336,7 +3489,7 @@ document.getElementById("tskip").onclick=closeTimer;
     } catch (_) { return []; }
   };
   const findExercise = (day, index) => days.find(d => d.key === day)?.ex?.[index];
-  const historyKey = (day, id) => PREFIX + "history:" + day + ":" + id;
+  const historyKey = (day, id) => PREFIX + "history:" + weightDay(day,id) + ":" + id;
   const normalizeWeight = text => String(text).trim().replace(/[۰-۹]/g, d => "۰۱۲۳۴۵۶۷۸۹".indexOf(d))
     .replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/٫/g, ".");
   const rowsHTML = rows => rows.length ? `<ul class="gym-weight-rows">${rows.slice().reverse().map(r =>
@@ -3375,14 +3528,22 @@ document.getElementById("tskip").onclick=closeTimer;
   const openHistory = (day, index) => {
     const e = findExercise(day, index); if (!e) return;
     const history = readHistory(historyKey(day, e[0]));
-    const saved = store.get(PREFIX + "wt:" + day + ":" + index);
+    const saved = store.get(weightKey(day,e[0]));
     if (!history.length && saved !== null && saved !== "") history.push({d:null, w:saved});
     openDialog("تاریخچهٔ " + (EX[e[0]]?.["ن"] || e[0]),
-      `<p>وزنه به کیلوگرم یا با توضیح خودت ثبت می‌شود. ثبت مجدد در همان روز، رکورد همان روز را اصلاح می‌کند.</p>` + rowsHTML(history));
+      `<p>${e[0]==="sideplank"?"زمان هر طرف را به ثانیه ثبت کن.":"وزنه یا سطح تمرین را ثبت کن."} با ثبت مجدد در همان روز، رکورد همان روز اصلاح می‌شود.</p>` + rowsHTML(history));
   };
   const openArchive = () => {
     let count = 0;
-    const content = OLD_PLAN.map(day => day.ex.map((e, i) => {
+    const retired = [["sat","chestrow"],["sun","backext"],["thu","bentlateral"]].map(([day,id])=>{
+      const history=readHistory(historyKey(day,id));
+      const saved=store.get(weightKey(day,id));
+      if(!history.length && saved)history.push({d:null,w:saved});
+      if(!history.length)return "";
+      count+=history.length;
+      return `<details><summary>نسخهٔ ۲ · ${days.find(d=>d.key===day).day} · ${esc(EX[id]["ن"])}</summary>${rowsHTML(history)}</details>`;
+    }).join("");
+    const content = retired + OLD_PLAN.map(day => day.ex.map((e, i) => {
       const history = readHistory(OLD_PREFIX + "wh:" + day.key + ":" + i);
       const saved = store.get(OLD_PREFIX + "wt:" + day.key + ":" + i);
       if (!history.length && saved !== null && saved !== "") history.push({d:null, w:saved});
@@ -3390,7 +3551,7 @@ document.getElementById("tskip").onclick=closeTimer;
       count += history.length;
       return `<details><summary>${esc(day.day)} · ${esc(e.name)}</summary>${rowsHTML(history)}</details>`;
     }).join("")).join("");
-    openDialog("آرشیو وزنه‌های برنامهٔ قبلی", `<p>این سوابق با نام حرکات برنامهٔ قبلی نگه داشته شده‌اند و فقط قابل مشاهده‌اند. برای جلوگیری از اشتباه، به جایگاه حرکات برنامهٔ جدید منتقل نشده‌اند.</p>` +
+    openDialog("آرشیو وزنه‌ها", `<p>سوابق حرکات حذف‌شده و نسخهٔ قدیمی اینجا می‌مانند. برای دیدن وزنه‌های پرس پا، هیپ‌تراست و نشر جانب جابه‌جا‌شده، «روند» را کنار همان حرکت باز کن.</p>` +
       (count ? content : `<p>در این مرورگر سابقه‌ای از برنامهٔ قبلی پیدا نشد. اگر فایل پشتیبان قبلی را داری، از بخش «بازیابی» واردش کن.</p>`));
   };
   const backup = () => {
@@ -3453,7 +3614,7 @@ document.getElementById("tskip").onclick=closeTimer;
         return;
       }
       entries.forEach(([key]) => pending.delete(key));
-      renderView(); syncTabs(); message("بازیابی انجام شد؛ سوابق قدیمی از دکمهٔ آرشیو قابل مشاهده‌اند.");
+      applyWednesday(); renderView(); syncTabs(); message("بازیابی انجام شد؛ سوابق قدیمی از دکمهٔ آرشیو قابل مشاهده‌اند.");
     } catch (_) { message("فایل پشتیبان معتبر برنامهٔ باشگاه نیست، یا دسترسی به حافظه ممکن نشد.", true); }
     finally { input.value = ""; }
   };
@@ -3475,9 +3636,11 @@ document.getElementById("tskip").onclick=closeTimer;
       if (!label || label.querySelector(".gym-history-button")) return;
       const button = document.createElement("button"); button.type = "button";
       button.className = "gym-history-button"; button.textContent = "روند";
-      button.setAttribute("aria-label", "تاریخچهٔ وزنهٔ " + (EX[e[0]]?.["ن"] || e[0]));
+      const name=EX[e[0]]?.["ن"] || e[0];
+      const measure=label.textContent.trim();
+      button.setAttribute("aria-label", "تاریخچهٔ " + name);
       button.onclick = () => openHistory(day.key, index); label.appendChild(button);
-      card.querySelector(".st.wt input")?.setAttribute("aria-label", "وزنهٔ " + (EX[e[0]]?.["ن"] || e[0]));
+      card.querySelector(".st.wt input")?.setAttribute("aria-label", measure+" "+name);
     });
   };
   const originalInfo = renderInfo, originalView = renderView;
@@ -3487,7 +3650,7 @@ document.getElementById("tskip").onclick=closeTimer;
     const exercise = findExercise(day, index); if (!exercise) return;
     const value = normalizeWeight(input.value); input.blur();
     if (value.length > 80) { message("وزنه یا توضیح کوتاه‌تر از ۸۰ حرف وارد کن.", true); return; }
-    const scalarKey = PREFIX + "wt:" + day + ":" + index;
+    const scalarKey = weightKey(day,exercise[0]);
     if (!value) { store.del(scalarKey); return; }
     const key = historyKey(day, exercise[0]); const history = readHistory(key);
     const saved = store.get(scalarKey);
@@ -3543,6 +3706,7 @@ document.addEventListener('visibilitychange',()=>{
 try{navigator.storage?.persist?.().catch(()=>{});}catch(_){}
 
 /* ================= راه‌اندازی اولیه ================= */
+applyWednesday();
 buildTabs();
 renderView();
 requestAnimationFrame(()=>{
