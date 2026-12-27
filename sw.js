@@ -1,5 +1,5 @@
 /* Versioned local shell; external tutorials are opened online. */
-const CACHE='gymplan-pro-20261226-1';
+const CACHE='gymplan-pro-20261227-3';
 const SHELL=['./','./index.html','./manifest.webmanifest','./assets/fonts/Vazirmatn-var.woff2','./assets/fonts/JetBrainsMono-var.woff2','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable-512.png','./assets/apple-touch-icon.png','./assets/favicon-32.png'];
 const cached = request => caches.match(request,{cacheName:CACHE});
 self.addEventListener('install',event=>event.waitUntil(
